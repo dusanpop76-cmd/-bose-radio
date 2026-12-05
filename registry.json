@@ -1,0 +1,46 @@
+
+{
+    "_links": {
+        "bmx_services_availability": {
+            "href": "../servicesAvailability"
+        }
+    },
+    "askAgainAfter": 1230482,
+    "bmx_services": [
+        {
+            "_links": {
+                "bmx_navigate": {
+                    "href": "/v1/navigate"
+                },
+                "bmx_token": {
+                    "href": "/v1/token"
+                },
+                "self": {
+                    "href": "/"
+                }
+            },
+            "askAdapter": false,
+            "assets": {
+                "color": "#000000",
+                "description": "Internet radio stations",
+                "name": "RadioBrowser",
+                "icons": {}
+            },
+            "authenticationModel": {
+                "anonymousAccount": {
+                    "autoCreate": true,
+                    "enabled": true
+                }
+            },
+            "baseUrl": "https://all.api.radio-browser.info/soundtouch",
+            "id": {
+                "name": "RADIO_BROWSER",
+                "value": 39
+            },
+            "streamTypes": [
+                "liveRadio",
+                "onDemand"
+            ]
+        }
+    ]
+}
